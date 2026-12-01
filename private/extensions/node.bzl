@@ -157,73 +157,73 @@ def _node_impl(module_ctx):
 
     node_archive(
         name = "nodejs24_amd64",
-        sha256 = "061ec3e3062115705b56b51fa9cc330ab50d34b6969387d4e4b1a50c6809acc2",
-        strip_prefix = "node-v24.22.3-linux-x64/",
-        urls = ["https://nodejs.org/dist/v24.22.3/node-v24.22.3-linux-x64.tar.gz"],
-        version = "24.22.3",
+        sha256 = "87245483164e626bcc267117435d5642609c53df37a26cc51d9545cc9956b49a",
+        strip_prefix = "node-v24.23.0-linux-x64/",
+        urls = ["https://nodejs.org/dist/v24.23.0/node-v24.23.0-linux-x64.tar.gz"],
+        version = "24.23.0",
         architecture = "amd64",
     )
 
     node_archive(
         name = "nodejs24_arm64",
-        sha256 = "261af2af250dfd7e9f25cf151d1b2713a0adf8f10a9ad116c4947f68627affe8",
-        strip_prefix = "node-v24.22.3-linux-arm64/",
-        urls = ["https://nodejs.org/dist/v24.22.3/node-v24.22.3-linux-arm64.tar.gz"],
-        version = "24.22.3",
+        sha256 = "bf65da170e4379961830989f2ae8e56cc537797ff836568da955ea66a267a7fd",
+        strip_prefix = "node-v24.23.0-linux-arm64/",
+        urls = ["https://nodejs.org/dist/v24.23.0/node-v24.23.0-linux-arm64.tar.gz"],
+        version = "24.23.0",
         architecture = "arm64",
     )
 
     node_archive(
         name = "nodejs24_ppc64le",
-        sha256 = "ba4b26ade1f7b3f5ba6756856815de58e353746004e7e46cc838243a6cbf3299",
-        strip_prefix = "node-v24.22.3-linux-ppc64le/",
-        urls = ["https://nodejs.org/dist/v24.22.3/node-v24.22.3-linux-ppc64le.tar.gz"],
-        version = "24.22.3",
+        sha256 = "68b988713e82647db13cfd151554c4750839746a5bba48c52371051e0c358d8b",
+        strip_prefix = "node-v24.23.0-linux-ppc64le/",
+        urls = ["https://nodejs.org/dist/v24.23.0/node-v24.23.0-linux-ppc64le.tar.gz"],
+        version = "24.23.0",
         architecture = "ppc64le",
     )
 
     node_archive(
         name = "nodejs24_s390x",
-        sha256 = "d8f84397c1478c0ed0c1b29343626ed0f5f1a0985df0c5975c30f0c03836631f",
-        strip_prefix = "node-v24.22.3-linux-s390x/",
-        urls = ["https://nodejs.org/dist/v24.22.3/node-v24.22.3-linux-s390x.tar.gz"],
-        version = "24.22.3",
+        sha256 = "76cce1c97eef36d90c92d108a99fc298731f61230912f6fe1320f9a585b894b6",
+        strip_prefix = "node-v24.23.0-linux-s390x/",
+        urls = ["https://nodejs.org/dist/v24.23.0/node-v24.23.0-linux-s390x.tar.gz"],
+        version = "24.23.0",
         architecture = "s390x",
     )
 
     node_archive(
         name = "nodejs26_amd64",
-        sha256 = "518674de2b621728a5e4486f5fb3b7d2900bb3cc4aa97969edaa463db99f9778",
-        strip_prefix = "node-v26.13.1-linux-x64/",
-        urls = ["https://nodejs.org/dist/v26.13.1/node-v26.13.1-linux-x64.tar.gz"],
-        version = "26.13.1",
+        sha256 = "a7fa9204c3f21869de0e3e6658ad8fbd119ade99de373d5791c3b72a7f34341c",
+        strip_prefix = "node-v26.14.0-linux-x64/",
+        urls = ["https://nodejs.org/dist/v26.14.0/node-v26.14.0-linux-x64.tar.gz"],
+        version = "26.14.0",
         architecture = "amd64",
     )
 
     node_archive(
         name = "nodejs26_arm64",
-        sha256 = "80a330b35415382878df18d41afbd106ea89bfb3be0087d6608e289a14c5cc7d",
-        strip_prefix = "node-v26.13.1-linux-arm64/",
-        urls = ["https://nodejs.org/dist/v26.13.1/node-v26.13.1-linux-arm64.tar.gz"],
-        version = "26.13.1",
+        sha256 = "206121672327663b8b41d73a3a72bd412f4e5d336aad55cbdb3abe4af06787c7",
+        strip_prefix = "node-v26.14.0-linux-arm64/",
+        urls = ["https://nodejs.org/dist/v26.14.0/node-v26.14.0-linux-arm64.tar.gz"],
+        version = "26.14.0",
         architecture = "arm64",
     )
 
     node_archive(
         name = "nodejs26_ppc64le",
-        sha256 = "f958bba5e944344d4dd87305ebbaba55cdb5be58211a24f4f6a12a6ae6bd16ee",
-        strip_prefix = "node-v26.13.1-linux-ppc64le/",
-        urls = ["https://nodejs.org/dist/v26.13.1/node-v26.13.1-linux-ppc64le.tar.gz"],
-        version = "26.13.1",
+        sha256 = "d8a0b718e1fed995d7d66c5c0e468af9bec83cbfa03ad65892428d70b37671e9",
+        strip_prefix = "node-v26.14.0-linux-ppc64le/",
+        urls = ["https://nodejs.org/dist/v26.14.0/node-v26.14.0-linux-ppc64le.tar.gz"],
+        version = "26.14.0",
         architecture = "ppc64le",
     )
 
     node_archive(
         name = "nodejs26_s390x",
-        sha256 = "f2baeb7be8821697e7038446bd8d06af164c0e8dcbc40439afe841dc68e6d8de",
-        strip_prefix = "node-v26.13.1-linux-s390x/",
-        urls = ["https://nodejs.org/dist/v26.13.1/node-v26.13.1-linux-s390x.tar.gz"],
-        version = "26.13.1",
+        sha256 = "d15449aeae6a805e535991bce7a833dce77b19a718a2f049626ea44aba790b70",
+        strip_prefix = "node-v26.14.0-linux-s390x/",
+        urls = ["https://nodejs.org/dist/v26.14.0/node-v26.14.0-linux-s390x.tar.gz"],
+        version = "26.14.0",
         architecture = "s390x",
     )
 
@@ -235,14 +235,14 @@ def _node_impl(module_ctx):
             "22_arm": "22.23.5",
             "22_ppc64le": "22.23.5",
             "22_s390x": "22.23.5",
-            "24_amd64": "24.22.3",
-            "24_arm64": "24.22.3",
-            "24_ppc64le": "24.22.3",
-            "24_s390x": "24.22.3",
-            "26_amd64": "26.13.1",
-            "26_arm64": "26.13.1",
-            "26_ppc64le": "26.13.1",
-            "26_s390x": "26.13.1",
+            "24_amd64": "24.23.0",
+            "24_arm64": "24.23.0",
+            "24_ppc64le": "24.23.0",
+            "24_s390x": "24.23.0",
+            "26_amd64": "26.14.0",
+            "26_arm64": "26.14.0",
+            "26_ppc64le": "26.14.0",
+            "26_s390x": "26.14.0",
         },
     )
 
