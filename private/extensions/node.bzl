@@ -193,37 +193,37 @@ def _node_impl(module_ctx):
 
     node_archive(
         name = "nodejs26_amd64",
-        sha256 = "a531f5c08156828506cb0db029ef0ed4c4411482a2961763bcb1408ff2dbc0c0",
-        strip_prefix = "node-v26.15.0-linux-x64/",
-        urls = ["https://nodejs.org/dist/v26.15.0/node-v26.15.0-linux-x64.tar.gz"],
-        version = "26.15.0",
+        sha256 = "1866b4e5a0116e006cdffd40c32980429760613406df18fa5e8900efd0a662cd",
+        strip_prefix = "node-v26.15.1-linux-x64/",
+        urls = ["https://nodejs.org/dist/v26.15.1/node-v26.15.1-linux-x64.tar.gz"],
+        version = "26.15.1",
         architecture = "amd64",
     )
 
     node_archive(
         name = "nodejs26_arm64",
-        sha256 = "7fee839b2ac4e5f1ed4cf56c2e484b317e9ca8e06b7829fa10ba465a98251e67",
-        strip_prefix = "node-v26.15.0-linux-arm64/",
-        urls = ["https://nodejs.org/dist/v26.15.0/node-v26.15.0-linux-arm64.tar.gz"],
-        version = "26.15.0",
+        sha256 = "445cbe20f8dd106dabd470c81bcb0f7758684dac81dc2b68dffcb8af6de927b5",
+        strip_prefix = "node-v26.15.1-linux-arm64/",
+        urls = ["https://nodejs.org/dist/v26.15.1/node-v26.15.1-linux-arm64.tar.gz"],
+        version = "26.15.1",
         architecture = "arm64",
     )
 
     node_archive(
         name = "nodejs26_ppc64le",
-        sha256 = "d7df208f1d43a279cbce9eaa9e63b2a579456402ef27f8088b64d872d5d040bc",
-        strip_prefix = "node-v26.15.0-linux-ppc64le/",
-        urls = ["https://nodejs.org/dist/v26.15.0/node-v26.15.0-linux-ppc64le.tar.gz"],
-        version = "26.15.0",
+        sha256 = "2e69638321034e59313b3a5f8b9eeb9b9eef9641825cc50d56a516ae0e297046",
+        strip_prefix = "node-v26.15.1-linux-ppc64le/",
+        urls = ["https://nodejs.org/dist/v26.15.1/node-v26.15.1-linux-ppc64le.tar.gz"],
+        version = "26.15.1",
         architecture = "ppc64le",
     )
 
     node_archive(
         name = "nodejs26_s390x",
-        sha256 = "182ba871b1346fcfddd43f0961135464c6694863669d876f7e846325616cb2c4",
-        strip_prefix = "node-v26.15.0-linux-s390x/",
-        urls = ["https://nodejs.org/dist/v26.15.0/node-v26.15.0-linux-s390x.tar.gz"],
-        version = "26.15.0",
+        sha256 = "6ef7c10a75f8ca0d983639c088b692aa6a21b1960d6dccba3b80340b88fc53b3",
+        strip_prefix = "node-v26.15.1-linux-s390x/",
+        urls = ["https://nodejs.org/dist/v26.15.1/node-v26.15.1-linux-s390x.tar.gz"],
+        version = "26.15.1",
         architecture = "s390x",
     )
 
@@ -239,10 +239,10 @@ def _node_impl(module_ctx):
             "24_arm64": "24.24.0",
             "24_ppc64le": "24.24.0",
             "24_s390x": "24.24.0",
-            "26_amd64": "26.15.0",
-            "26_arm64": "26.15.0",
-            "26_ppc64le": "26.15.0",
-            "26_s390x": "26.15.0",
+            "26_amd64": "26.15.1",
+            "26_arm64": "26.15.1",
+            "26_ppc64le": "26.15.1",
+            "26_s390x": "26.15.1",
         },
     )
 
