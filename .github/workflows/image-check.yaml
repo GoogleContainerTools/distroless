@@ -35,9 +35,10 @@ jobs:
         run: |
           go install github.com/google/go-containerregistry/cmd/crane@v0.21.6
           go install github.com/reproducible-containers/diffoci/cmd/diffoci@v0.1.8
-          go install filippo.io/mkcert@latest
-          sudo curl -fsSL "https://github.com/project-zot/zot/releases/download/v2.0.2-rc2/zot-linux-amd64-minimal" > /usr/local/bin/zot
-          sudo chmod +x /usr/local/bin/zot
+          go install filippo.io/mkcert@v1.4.4
+          curl -fsSL "https://github.com/project-zot/zot/releases/download/v2.1.24/zot-linux-amd64-minimal" -o /tmp/zot
+          echo "915187d7bb0d122985e5225e06d652d2b6f995b45a18082e3da6f8f6a53fcc3b  /tmp/zot" | sha256sum -c -
+          sudo install -m 755 /tmp/zot /usr/local/bin/zot
 
       - name: Diff All Images
         id: diff
